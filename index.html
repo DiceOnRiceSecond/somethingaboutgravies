@@ -210,7 +210,7 @@
   // parent: nama fungsi yang memanggilnya (menentukan cabang di menu kiri)
   // Urutan daftar = urutan pohon pemanggilan, dan nomor n = nomor FL pada nama file gambar
   const FUNCTIONS = [
-    { n: 1,  name: "main",                args: "",                  group: "main",     parent: null,               note: "Program utama: tanya, muat, hitung, cetak." },
+    { n: 1,  name: "main",                args: "",                  group: "main",     parent: null,               note: "Program utama: tanya, muat, hitung, cetak laporan." },
     { n: 2,  name: "ask_user",            args: "",                  group: "ask",      parent: "main",             note: "Menanyakan protein dan organisme." },
     { n: 3,  name: "load_protein",        args: "item, organism",    group: "load",     parent: "main",             note: "Memuat satu protein dari NCBI." },
     { n: 4,  name: "get_fasta_text",      args: "item, organism",    group: "load",     parent: "load_protein",     note: "Mengambil teks FASTA dari NCBI." },
@@ -222,10 +222,9 @@
     { n: 10, name: "mass",                args: "seq",               group: "analyze",  parent: "analyze_protein",  note: "Menghitung massa rata-rata protein." },
     { n: 11, name: "gravy",               args: "seq",               group: "analyze",  parent: "analyze_protein",  note: "Menghitung rata-rata hidropati seluruh protein." },
     { n: 12, name: "rough_charge",        args: "seq",               group: "analyze",  parent: "analyze_protein",  note: "Menghitung selisih residu positif dan negatif." },
-    { n: 13, name: "print_report",        args: "r",                 group: "print",    parent: "main",             note: "Mencetak laporan lengkap." },
-    { n: 14, name: "print_basic",         args: "r",                 group: "print",    parent: "print_report",     note: "Mencetak bagian [1] sifat dasar." },
-    { n: 15, name: "print_composition",   args: "r",                 group: "print",    parent: "print_report",     note: "Mencetak bagian [2] komposisi asam amino." },
-    { n: 16, name: "print_hydropathy",    args: "r",                 group: "print",    parent: "print_report",     note: "Mencetak bagian [3]: jendela paling hidrofobik dan paling hidrofilik." },
+    { n: 13, name: "print_basic",         args: "r",                 group: "print",    parent: "main",             note: "Mencetak bagian [1] sifat dasar." },
+    { n: 14, name: "print_composition",   args: "r",                 group: "print",    parent: "main",             note: "Mencetak bagian [2] komposisi asam amino." },
+    { n: 15, name: "print_hydropathy",    args: "r",                 group: "print",    parent: "main",             note: "Mencetak bagian [3]: jendela paling hidrofobik dan paling hidrofilik." },
   ];
 
   const GROUP_COLOR = {
